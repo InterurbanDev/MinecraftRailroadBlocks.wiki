@@ -18,9 +18,9 @@ This mod adds several railroad-themed blocks to Minecraft.
 
 | Minecraft Version | Supported |
 | --- | --- |
-| >= 1.17.0 | :x: |
+| >= 1.17 | :x: |
 | 1.16.x | :white_check_mark: |
-| < 1.16.0 | :x: |
+| < 1.16 | :x: |
 
 ## Fabric
 
