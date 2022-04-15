@@ -40,6 +40,22 @@ The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are
 | Transparent | Yes |
 | Waterloggable | Yes |
 
+# Whistle Sign
+
+**This block is only available in Beta v0.1.3 on Fabric. It will be coming to release and Forge soon.**
+
+The whistle sign notifies a train driver that they are required to blow the whistle/horn at this location. It can be built by placing an iron ingot in the bottom middle slot and white dye in the center slot in a crafting bench.
+
+![2022-04-11_17 13 09](https://user-images.githubusercontent.com/72585301/162835939-108b552a-4b78-413b-980f-34241d913a73.png)
+
+| Whistle Sign | |
+| --- | --- |
+| Stackable | Yes (64) |
+| Strength | 2 |
+| Tools | Hand, Axe |
+| Transparent | No |
+| Waterloggable | Yes |
+
 # Wooden Crossbuck
 
 The wooden crossbuck warns that you are near a railroad crossing. The wooden crossbuck is a slightly cheaper to produce version of the crossbuck, but it is weaker. It can be built by using five iron ingots in an X shape and one wooden stick in the bottom middle slot.
