@@ -1,5 +1,6 @@
 # Frequently Asked Questions (FAQ)
-### Will you add version support for Minecraft 1.X.X?
+**Will you add version support for Minecraft 1.X.X?**
+
 We have not decided which versions will be supported and which will not. If you want us to consider a specific version, please consider creating an issue/discussion for it on the Github page.
 That being said here's some things to consider:
 * We will not consider support for any version prior to Minecraft 1.0.0. (Alpha and Beta versions)
