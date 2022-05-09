@@ -2,7 +2,7 @@
 
 ![Railroad Blocks](https://user-images.githubusercontent.com/72585301/162553408-f6b9f69a-90e4-493c-a72f-1f7e793d3c7b.png)
 
-This mod adds several railroad-themed blocks to Minecraft.
+This mod adds several railroad-themed blocks to Minecraft. This wiki is for the Fabric version of this mod.
 
 # Versions
 
