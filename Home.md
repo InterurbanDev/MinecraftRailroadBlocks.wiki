@@ -11,7 +11,7 @@ This mod adds several railroad-themed blocks to Minecraft. This wiki is for the 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
 | 0.3.0 | :white_check_mark: | Added signaling flags |
-| 0.2.0 | :white_check_mark: | Added whistle sign |
+| 0.2.0 | :x: | Added whistle sign |
 | 0.1.2 | :x: | Added a custom mod tab |
 | 0.1.1 | :x: | Updated mod to 1.18.2 |
 | 0.1.0 | :x: | Initial Mod |
