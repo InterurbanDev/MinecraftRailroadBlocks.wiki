@@ -24,7 +24,8 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 | Minecraft Version | Supported |
 | --- | --- |
-| >= 1.19 | :x: |
+| 1.19.3 | :x: |
+| 1.19 - 1.19.2 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | 1.17.x | :x: |
 | 1.16.x | :white_check_mark: |
