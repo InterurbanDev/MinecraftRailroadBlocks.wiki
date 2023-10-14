@@ -10,7 +10,8 @@ This mod adds several railroad-themed blocks to Minecraft. This wiki is for the 
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
-| 0.3.2 | :white_check_mark: | Fixed translation error |
+| 0.3.3 | :white_check_mark: | Fixed translation error |
+| 0.3.2 | :x: | Various changes |
 | 0.3.1 | :x: | Added blue flag |
 | 0.3.0 | :x: | Added signaling flags |
 | 0.2.0 | :x: | Added whistle sign |
