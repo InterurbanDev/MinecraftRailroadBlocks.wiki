@@ -22,7 +22,8 @@ This mod also has a Fabric version. You can view its source [here](https://githu
 Please note that the Fabric version of this mod only supports the following versions.
 | Minecraft Version | Supported |
 | --- | --- |
-| 1.19.3+ | :white_check_mark: |
+| 1.20.x | :white_check_mark: |
+| 1.19.3 - 1.19.4 | :white_check_mark: |
 | 1.19 - 1.19.2 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | < 1.18 | :x: |
