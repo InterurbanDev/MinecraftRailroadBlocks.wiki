@@ -4,6 +4,9 @@
 
 This mod adds several railroad-themed blocks to Minecraft. This wiki is for the Forge version of this mod. [Click here](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/wiki) to go to the Fabric wiki.
 
+You can download Railroad Blocks from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-forge) or [Modrinth](https://modrinth.com/mod/railroad-blocks).
+(_Modrinth download may not yet be available._)
+
 # Versions
 
 ## Mod Versions
