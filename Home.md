@@ -12,6 +12,7 @@ You can download Railroad Blocks from [CurseForge](https://www.curseforge.com/mi
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.3.4 | :white_check_mark: | Updated to 1.20.x, fixed recipes |
 | 0.3.3 | :white_check_mark: | Fixed translation error |
 | 0.3.2 | :x: | Minor fixes |
 | 0.3.1 | :x: | Added blue flag |
