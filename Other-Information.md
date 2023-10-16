@@ -1,6 +1,6 @@
 # Issues
 You can report issues with this mod in the following locations:
-* [Forge Issues](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/issues)
+* [Forge/NeoForged Issues](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/issues)
 * [Fabric Issues](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/issues)
 
 # Suggestions
