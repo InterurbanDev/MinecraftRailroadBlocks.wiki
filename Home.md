@@ -2,7 +2,7 @@
 
 ![Railroad Blocks](https://user-images.githubusercontent.com/72585301/162553408-f6b9f69a-90e4-493c-a72f-1f7e793d3c7b.png)
 
-This mod adds several railroad-themed blocks to Minecraft. This wiki is for the Forge version of this mod. [Click here](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/wiki) to go to the Fabric wiki.
+This mod adds several railroad-themed blocks to Minecraft. This wiki is for the Forge/NeoForged version of this mod. [Click here](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/wiki) to go to the Fabric wiki.
 
 You can download Railroad Blocks from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-forge) or [Modrinth](https://modrinth.com/mod/railroad-blocks).
 
@@ -28,7 +28,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 | Minecraft Version | Supported |
 | --- | --- |
-| 1.20.x | :x: |
+| 1.20.x | :white_check_mark: |
 | 1.19.3 - 1.19.4 | :x: |
 | 1.19 - 1.19.2 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
