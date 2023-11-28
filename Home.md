@@ -4,9 +4,9 @@
 
 **This repository will soon be the only official repository for Railroad Blocks. The Fabric repository will be retired, and the Fabric version will be hosted here.**
 
-This mod adds several railroad-themed blocks to Minecraft. This wiki is for the Forge/NeoForge version of this mod. [Click here](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/wiki) to go to the Fabric wiki.
+This mod adds several railroad-themed blocks to Minecraft.
 
-You can download Railroad Blocks from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-forge) or [Modrinth](https://modrinth.com/mod/railroad-blocks).
+You can download Railroad Blocks from [Modrinth](https://modrinth.com/mod/railroad-blocks), [CurseForge (Fabric)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-fabric), or [CurseForge (Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-forge).
 
 # Versions
 
@@ -14,6 +14,7 @@ You can download Railroad Blocks from [CurseForge](https://www.curseforge.com/mi
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.4.0 | :white_check_mark: | Reworked project files |
 | 0.3.4 | :white_check_mark: | Updated to 1.20.x, fixed recipes |
 | 0.3.3 | :white_check_mark: | Fixed translation error |
 | 0.3.2 | :x: | Minor fixes |
@@ -31,15 +32,11 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | Minecraft Version | Supported |
 | --- | --- |
 | 1.20.x | :white_check_mark: |
-| 1.19.3 - 1.19.4 | :x: |
+| 1.19.3 - 1.19.4 | :white_check_mark: (Fabric only) |
 | 1.19 - 1.19.2 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | 1.17.x | :x: |
-| 1.16.x | :white_check_mark: |
+| 1.16.x | :white_check_mark: (Forge only) |
 | < 1.16 | :x: |
 
 This shows all Minecraft versions for which a current version of the mod is available.
-
-## Fabric
-
-[Click here](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric) to go to the Fabric version of this mod.
