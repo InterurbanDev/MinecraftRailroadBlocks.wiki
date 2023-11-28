@@ -1,20 +1,22 @@
 # Iron Crossbuck
 
-The iron crossbuck warns that you are near a railroad crossing. The iron crossbuck is a slightly more expensive version of the crossbuck, but it is stronger. It can be built by using six iron ingots.
+The iron crossbuck warns that you are near a railroad crossing. The iron crossbuck is a slightly more expensive version of the crossbuck, but it is stronger. It can be built by using six iron ingots in a crafting bench, which gives you three iron crossbucks.
 
-![2022-04-07_21 38 20](https://user-images.githubusercontent.com/72585301/162346964-61e132c3-0d31-4ff7-a2ab-624df8d4006f.png)
+![2022-04-11_17 13 37](https://user-images.githubusercontent.com/72585301/162835378-26fe8d70-ba58-4640-8d6e-8617fad933c1.png)
 
 | Iron Crossbuck |  |
 | --- | --- |
 | Stackable | Yes (64) |
 | Strength | 2 |
 | Tools | Hand, Axe |
-| Transparent | Yes |
+| Transparent | No |
 | Waterloggable | Yes |
 
 # Iron Pole
 
-The iron pole is a block which can be used to elevate other sign blocks. The iron version is slightly stronger than the wooden variant. It can be built by using three iron ingots in a straight line.
+The iron pole is a block which can be used to elevate other sign blocks. The iron version is slightly stronger than the wooden variant. It can be built by using three iron ingots in a straight line in a crafting bench.
+
+In v0.4.0+, you are given two iron poles when using this recipe.
 
 ![2022-04-07_21 38 35](https://user-images.githubusercontent.com/72585301/162346771-268d3377-6b2c-49bd-aefb-f99eb26aea34.png)
 
@@ -23,21 +25,21 @@ The iron pole is a block which can be used to elevate other sign blocks. The iro
 | Stackable | Yes (64) |
 | Strength | 2 |
 | Tools | Hand, Axe |
-| Transparent | Yes |
+| Transparent | No |
 | Waterloggable | Yes |
 
 # Railroad Crossing Advance Warning Sign
 
-The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are approaching a railroad crossing. It can be constructed similarly to a compass with four iron ingots, but using yellow dye instead of redstone dust.
+The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are approaching a railroad crossing. It can be constructed in a crafting bench similarly to a compass with four iron ingots, but using yellow dye instead of redstone dust, which gives you three signs.
 
-![2022-04-07_21 38 43](https://user-images.githubusercontent.com/72585301/162346651-a1161c86-95b6-4d7a-a991-8cdbd194bff9.png)
+![2022-04-11_17 13 20](https://user-images.githubusercontent.com/72585301/162835577-099dc597-4e93-4a93-a9aa-c64324ad2660.png)
 
 | RXR Advance Sign |  |
 | --- | --- |
 | Stackable | Yes (64) |
 | Strength | 2 |
 | Tools | Hand, Axe |
-| Transparent | Yes |
+| Transparent | No |
 | Waterloggable | Yes |
 
 # Whistle Sign
@@ -58,21 +60,21 @@ The whistle sign notifies a train driver that they are required to blow the whis
 
 # Wooden Crossbuck
 
-The wooden crossbuck warns that you are near a railroad crossing. The wooden crossbuck is a slightly cheaper to produce version of the crossbuck, but it is weaker. It can be built by using five iron ingots in an X shape and one wooden stick in the bottom middle slot.
+The wooden crossbuck warns that you are near a railroad crossing. The wooden crossbuck is a slightly cheaper to produce version of the crossbuck, but it is weaker. It can be built by using five iron ingots in an X shape and one wooden stick in the bottom middle slot in a crafting bench, which gives you three wooden crossbucks.
 
-![2022-04-06_21 47 05-1](https://user-images.githubusercontent.com/72585301/162104199-e94b29be-a7dc-43a9-b060-fa6c44fa2463.png)
+![2022-04-11_17 13 33](https://user-images.githubusercontent.com/72585301/162835500-e710e526-5f51-4170-8a91-4fab786df7d5.png)
 
 | Wooden Crossbuck |  |
 | --- | --- |
 | Stackable | Yes (64) |
 | Strength | 1 |
 | Tools | Hand, Axe |
-| Transparent | Yes |
+| Transparent | No |
 | Waterloggable | Yes |
 
 # Wooden Pole
 
-The wooden pole is a block which can be used to elevate other sign blocks. It can be built by using three sticks in a straight line.
+The wooden pole is a block which can be used to elevate other sign blocks. It can be built by using three sticks in a straight line in a crafting bench.
 
 ![2022-04-07_21 38 28](https://user-images.githubusercontent.com/72585301/162346840-99c039d5-6c22-4e47-9212-8e6e7f356a46.png)
 
@@ -81,5 +83,5 @@ The wooden pole is a block which can be used to elevate other sign blocks. It ca
 | Stackable | Yes (64) |
 | Strength | 1 |
 | Tools | Hand, Axe |
-| Transparent | Yes |
+| Transparent | No |
 | Waterloggable | Yes |
