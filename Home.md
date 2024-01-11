@@ -31,7 +31,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 | Minecraft Version | Fabric | Forge | NeoForged |
 | --- | --- | --- | --- |
-| > 1.20.2 | :white_check_mark: | :white_check_mark: | :x: |
+| 1.20.2+ | :white_check_mark: | :white_check_mark: | :x: |
 | 1.20.1 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 1.20 | :white_check_mark: | :white_check_mark: | N/A |
 | 1.19.3 - 1.19.4 | :white_check_mark: | :x: | N/A |
