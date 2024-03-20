@@ -6,7 +6,15 @@
 
 This mod adds several railroad-themed blocks to Minecraft.
 
-You can download Railroad Blocks from [Modrinth](https://modrinth.com/mod/railroad-blocks), [CurseForge (Fabric)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-fabric), or [CurseForge (Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-forge).
+You can download Railroad Blocks from the following locations:
+
+[![Download from Modrinth](https://raw.githubusercontent.com/Prospector/badges/master/modrinth-badge-72h-padded.png)](https://modrinth.com/mod/railroad-blocks)
+
+[![Download Fabric Version from CurseForge](https://cf.way2muchnoise.eu/title/606729.svg)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks)
+[![Download Forge Version from CurseForge](https://cf.way2muchnoise.eu/title/684961.svg)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-forge)
+
+[![Download from GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/releases)
+
 
 # Versions
 
