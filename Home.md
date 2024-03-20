@@ -2,8 +2,6 @@
 
 ![Railroad Blocks](https://user-images.githubusercontent.com/72585301/162553408-f6b9f69a-90e4-493c-a72f-1f7e793d3c7b.png)
 
-**This repository will soon be the only official repository for Railroad Blocks. The Fabric repository will be retired as the Fabric version is now hosted here.**
-
 This mod adds several railroad-themed blocks to Minecraft.
 
 You can download Railroad Blocks from the following locations:
