@@ -47,6 +47,6 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.16.x | :x: | :white_check_mark: | N/A |
 | < 1.16 | :x: | :x: | N/A |
 
-* NeoForge is currently undergoing significant changes to the mod loader. New mod loader versions may break mods. Expect issues when using different mod loader versions.
+\* NeoForge is currently undergoing significant changes to the mod loader. New mod loader versions may break mods. Expect issues when using different mod loader versions.
 
 This shows all Minecraft versions for which a current version of the mod is available.
