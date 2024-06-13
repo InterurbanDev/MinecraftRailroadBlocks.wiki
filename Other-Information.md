@@ -16,6 +16,12 @@ That being said here's some things to consider:
 * The main reason to support older versions is compatibility with other mods. Versions with more mods available are more likely to be considered.
 * Older versions of Minecraft may not support features this mod implements.
 
+***
+
+**Will you create your own track system (like Create or Immersive Railroading)?**
+
+This is not planned. I simply do not have the skill or knowledge required to create that kind of system. This mod will feature primarily decorative blocks, although some interactive blocks are planned for development.
+
 # Differences between Mod Loaders
 ## Versions after v0.4.0
 For versions after v0.4.0, there are few differences between the two mod loaders, and they are updated at the same time.
