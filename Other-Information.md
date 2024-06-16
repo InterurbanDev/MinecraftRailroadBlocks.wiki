@@ -1,6 +1,12 @@
 # Issues
 You can report issues with this mod in the [issues tab](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/issues) above. This is the only official place for bug reports at this time.
 
+# Dependencies
+## Architectury API
+The [Architectury API](https://github.com/architectury/architectury-api) is required for all versions after and including v0.5.0. However, older version do not require Architectury
+## Fabric API
+The [Fabric API](https://github.com/FabricMC/fabric) is required for all Fabric versions of this mod.
+
 # Suggestions
 If you have any suggestions you can submit them in the [ideas section](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
 
@@ -21,6 +27,12 @@ That being said here's some things to consider:
 **Will you create your own track system (like Create or Immersive Railroading)?**
 
 This is not planned. I simply do not have the skill or knowledge required to create that kind of system. This mod will feature primarily decorative blocks, although some interactive blocks are planned for development.
+
+***
+
+**Why is the Architectury API required now?**
+
+The simple answer is it makes it easier for me to develop this mod. Basically, Architectury allows me to develop one version of the mod and release it on several mod loaders. This isn't perfect, and there may be times where an issue is only present on one mod loader or I am unable to release a version for one mod loader. However, it is a lot easier than having several different versions of the mod developed independently.
 
 # Differences between Mod Loaders
 ## Versions after v0.4.0
