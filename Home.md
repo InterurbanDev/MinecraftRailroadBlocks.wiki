@@ -20,6 +20,7 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.5.0-beta | :white_check_mark: | Added support for 1.21 and made Architectury a required dependency |
 | 0.4.0 | :white_check_mark: | Reworked project files |
 | 0.3.4 | :white_check_mark: | Updated to 1.20.x, fixed recipes |
 | 0.3.3 | :white_check_mark: | Fixed translation error |
@@ -37,7 +38,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 | Minecraft Version | Fabric | Forge | NeoForged |
 | --- | --- | --- | --- |
-| 1.21 | :x: | :x: | :x: |
+| 1.21 | :white_check_mark: | :x: | :x: |
 | 1.20.6 | :white_check_mark: | :x: | :white_check_mark: * |
 | 1.20.5 | :white_check_mark: | N/A | :white_check_mark: * |
 | 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
