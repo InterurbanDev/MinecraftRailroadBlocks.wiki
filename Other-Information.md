@@ -2,6 +2,11 @@
 You can report issues with this mod in the [issues tab](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/issues) above. This is the only official place for bug reports at this time.
 
 # Dependencies
+## Dependency List
+| Version | Architectury | Fabric API |
+| --- | --- | --- |
+| >= v0.5.0 | ✅ | Fabric Only |
+| <= v0.4.0 | ❌ | Fabric Only |
 ## Architectury API
 The [Architectury API](https://github.com/architectury/architectury-api) is required for all versions after and including v0.5.0. However, older version do not require Architectury
 ## Fabric API
