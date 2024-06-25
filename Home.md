@@ -20,7 +20,8 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
-| 0.5.0-beta | :white_check_mark: | Added support for 1.21 and made Architectury a required dependency |
+| 0.5.0 | :white_check_mark: | Added support for 1.21 and made Architectury a required dependency |
+| 0.5.0-beta | :x: | Added support for 1.21 and made Architectury a required dependency |
 | 0.4.0 | :white_check_mark: | Reworked project files |
 | 0.3.4 | :white_check_mark: | Updated to 1.20.x, fixed recipes |
 | 0.3.3 | :white_check_mark: | Fixed translation error |
@@ -36,19 +37,19 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 ## Supported Minecraft Versions
 
-| Minecraft Version | Fabric | Forge | NeoForged |
-| --- | --- | --- | --- |
-| 1.21 | :white_check_mark: | :x: | :x: |
-| 1.20.6 | :white_check_mark: | :x: | :white_check_mark: * |
-| 1.20.5 | :white_check_mark: | N/A | :white_check_mark: * |
-| 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 1.20 | :white_check_mark: | :white_check_mark: | N/A |
-| 1.19.3 - 1.19.4 | :white_check_mark: | :x: | N/A |
-| 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A |
-| 1.18.x | :white_check_mark: | :white_check_mark: | N/A |
-| 1.17.x | :x: | :x: | N/A |
-| 1.16.x | :x: | :white_check_mark: | N/A |
-| < 1.16 | :x: | :x: | N/A |
+| Minecraft Version | Fabric | Forge | NeoForged | Quilt |
+| --- | --- | --- | --- | --- |
+| 1.21 | :white_check_mark: | :x: | :white_check_mark: | Planned |
+| 1.20.6 | :white_check_mark: | :x: | :white_check_mark: * | :x: |
+| 1.20.5 | :white_check_mark: | N/A | :white_check_mark: * | :x: |
+| 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1.20 | :white_check_mark: | :white_check_mark: | N/A | :x: |
+| 1.19.3 - 1.19.4 | :white_check_mark: | :x: | N/A | :x: |
+| 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A | :x: |
+| 1.18.x | :white_check_mark: | :white_check_mark: | N/A | :x: |
+| 1.17.x | :x: | :x: | N/A | :x: |
+| 1.16.x | :x: | :white_check_mark: | N/A | :x: |
+| < 1.16 | :x: | :x: | N/A | :x: |
 
 \* NeoForge is currently undergoing significant changes to the mod loader. New mod loader versions may break mods. Expect issues when using different mod loader versions.
 
