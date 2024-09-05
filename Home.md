@@ -24,8 +24,8 @@ You can download Railroad Blocks from the following locations:
 | 0.5.0 | :x: | Added support for 1.21 and made Architectury a required dependency |
 | 0.5.0-beta | :x: | Added support for 1.21 and made Architectury a required dependency |
 | 0.4.0 | :white_check_mark: | Reworked project files |
-| 0.3.4 | :white_check_mark: | Updated to 1.20.x, fixed recipes |
-| 0.3.3 | :white_check_mark: | Fixed translation error |
+| 0.3.4 | :x: | Updated to 1.20.x, fixed recipes |
+| 0.3.3 | :x: | Fixed translation error |
 | 0.3.2 | :x: | Minor fixes |
 | 0.3.1 | :x: | Added blue flag |
 | 0.3.0 | :x: | Added signaling flags |
@@ -45,7 +45,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.20.5 | :white_check_mark: | N/A | :white_check_mark: * | :x: |
 | 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 1.20 | :white_check_mark: | :white_check_mark: | N/A | :x: |
-| 1.19.3 - 1.19.4 | :white_check_mark: | :x: | N/A | :x: |
+| 1.19.3 - 1.19.4 | Discontinued | :x: | N/A | :x: |
 | 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | 1.18.x | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | 1.17.x | :x: | :x: | N/A | :x: |
