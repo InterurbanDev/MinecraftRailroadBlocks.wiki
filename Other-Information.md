@@ -12,6 +12,14 @@ The [Architectury API](https://github.com/architectury/architectury-api) is requ
 ## Fabric API
 The [Fabric API](https://github.com/FabricMC/fabric) is required for all Fabric versions of this mod.
 
+# Languages
+Minecraft Railroad Blocks supports the following languages:
+| Language | Support Type | Versions | Percentage Translated |
+| --- | --- | --- | --- |
+| American English | ✅ | ✅ | 100% |
+| British English | ✅ | ✅ | 100% |
+| Simplified Chinese | Community | v0.3.2+ | 90% |
+
 # Suggestions
 If you have any suggestions you can submit them in the [ideas section](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
 
