@@ -4,15 +4,16 @@
 
 This mod adds several railroad-themed blocks to Minecraft.
 
+![Available for Fabric](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/fabric_vector.svg)
+![Available for Forge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/forge_vector.svg)
+![Available for NeoForge](https://interurban.dev/resources/neoforge_vector.svg)
+[![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
+
 You can download Railroad Blocks from the following locations:
 
-[![Download from Modrinth](https://raw.githubusercontent.com/Prospector/badges/master/modrinth-badge-72h-padded.png)](https://modrinth.com/mod/railroad-blocks)
-
-[![Download Fabric Version from CurseForge](https://cf.way2muchnoise.eu/title/606729.svg)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks)
-[![Download Forge Version from CurseForge](https://cf.way2muchnoise.eu/title/684961.svg)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks-forge)
-
-[![Download from GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/releases)
-
+[![Available on CurseForge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg)](https://www.curseforge.com/minecraft/mc-mods/railroad-blocks)
+[![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/railroad-blocks)
+[![Available on GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/releases)
 
 # Versions
 
@@ -42,11 +43,11 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | Minecraft Version | Fabric | Forge | NeoForged | Quilt |
 | --- | --- | --- | --- | --- |
 | 1.21.x | :white_check_mark: | :x: | :white_check_mark: | Planned |
-| 1.20.6 | :white_check_mark: | :x: | :white_check_mark: | :x: |
-| 1.20.5 | :white_check_mark: | N/A | :white_check_mark: | :x: |
+| 1.20.6 | Creative Only | :x: | Discontinued (v0.4.0) | :x: |
+| 1.20.5 | Creative Only | N/A | Discontinued (v0.4.0) | :x: |
 | 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 1.20 | :white_check_mark: | :white_check_mark: | N/A | :x: |
-| 1.19.3 - 1.19.4 | Discontinued | :x: | N/A | :x: |
+| 1.19.3 - 1.19.4 | Discontinued (v0.3.1) | :x: | N/A | :x: |
 | 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | 1.18.x | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | 1.17.x | :x: | :x: | N/A | :x: |
