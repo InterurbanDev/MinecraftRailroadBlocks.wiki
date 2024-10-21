@@ -20,6 +20,8 @@ Minecraft Railroad Blocks supports the following languages:
 | British English | ✅ | ✅ | 100% |
 | Simplified Chinese | Community | v0.3.2+ | 90% |
 
+[![Help me Translate](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/translate/generic-singular_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/blob/main/CONTRIBUTING.md)
+
 # Suggestions
 If you have any suggestions you can submit them in the [ideas section](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
 
