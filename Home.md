@@ -42,7 +42,8 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 | Minecraft Version | Fabric | Forge | NeoForged | Quilt |
 | --- | --- | --- | --- | --- |
-| 1.21.x | :white_check_mark: | :x: | :white_check_mark: | Planned |
+| 1.21.2 | :x: | :x: | :x: | :x: |
+| 1.21 - 1.21.2 | :white_check_mark: | :x: | :white_check_mark: | :x: |
 | 1.20.6 | Creative Only | :x: | Discontinued (v0.4.0) | :x: |
 | 1.20.5 | Creative Only | N/A | Discontinued (v0.4.0) | :x: |
 | 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
