@@ -21,6 +21,7 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.6.0 | :white_check_mark: | Added Crossing Lights! |
 | 0.5.2 | :white_check_mark: | Fixed issue with en_gb translation. |
 | 0.5.1 | :white_check_mark: | Added the Old Whistle Sign and fixed several bugs. |
 | 0.5.0 | :x: | Added support for 1.21 and made Architectury a required dependency |
