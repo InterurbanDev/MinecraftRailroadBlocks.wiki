@@ -42,6 +42,19 @@ The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are
 | Transparent | No |
 | Waterloggable | Yes |
 
+# Railroad Crossing Lights
+**This block is currently non-functional, and only decorative!**
+
+The crossing lights warn of an approaching train when flashing. Currently this block is only decorative and has no in-game functionality.
+
+| RXR Advance Sign |  |
+| --- | --- |
+| Stackable | Yes (64) |
+| Strength | 2 |
+| Tools | Hand, Axe |
+| Transparent | No |
+| Waterloggable | Yes |
+
 # Whistle Sign
 
 The whistle sign notifies a train driver that they are required to blow the whistle/horn at this location. It can be built by placing an iron ingot in the bottom middle slot and white dye in the center slot in a crafting bench.
