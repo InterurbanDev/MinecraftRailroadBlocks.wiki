@@ -47,7 +47,9 @@ The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are
 
 The crossing lights warn of an approaching train when flashing. Currently this block is only decorative and has no in-game functionality.
 
-| RXR Advance Sign |  |
+![2024-11-16_17 20 37](https://github.com/user-attachments/assets/c3cbcbca-e336-4bfb-983d-cef3028c4e2e)
+
+| Railroad Crossing Lights |  |
 | --- | --- |
 | Stackable | Yes (64) |
 | Strength | 2 |
