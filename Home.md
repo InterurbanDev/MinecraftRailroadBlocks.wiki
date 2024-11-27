@@ -45,8 +45,8 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | --- | --- | --- | --- | --- |
 | 1.21.2 | :x: | :x: | :x: | :x: |
 | 1.21 - 1.21.2 | :white_check_mark: | :x: | :white_check_mark: | :x: |
-| 1.20.6 | Creative Only | :x: | Discontinued (v0.4.0) | :x: |
-| 1.20.5 | Creative Only | N/A | Discontinued (v0.4.0) | :x: |
+| 1.20.6 | Discontinued (v0.5.2 | :x: | Discontinued (v0.4.0) | :x: |
+| 1.20.5 | Discontinued (v0.5.2) | N/A | Discontinued (v0.4.0) | :x: |
 | 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 1.20 | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | 1.19.3 - 1.19.4 | Discontinued (v0.3.1) | :x: | N/A | :x: |
