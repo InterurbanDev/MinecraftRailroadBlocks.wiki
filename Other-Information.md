@@ -1,14 +1,13 @@
 # Issues
-You can report issues with this mod in the [issues tab](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/issues) above. This is the only official place for bug reports at this time.
+You can report issues with this mod in the [issues tab](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues) above. You can also start a [discussion on GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions) or contact us on [Bluesky](https://bsky.app/profile/interurban.dev).
 
 # Dependencies
-## Dependency List
 | Version | Architectury | Fabric API |
 | --- | --- | --- |
 | >= v0.5.0 | ✅ | Fabric Only |
 | <= v0.4.0 | ❌ | Fabric Only |
 ## Architectury API
-The [Architectury API](https://github.com/architectury/architectury-api) is required for all versions after and including v0.5.0. However, older version do not require Architectury
+The [Architectury API](https://github.com/architectury/architectury-api) is required for all versions after and including v0.5.0. However, older version do not require Architectury API.
 ## Fabric API
 The [Fabric API](https://github.com/FabricMC/fabric) is required for all Fabric versions of this mod.
 
@@ -23,7 +22,7 @@ Minecraft Railroad Blocks supports the following languages:
 [![Help me Translate](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/translate/generic-singular_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/blob/main/CONTRIBUTING.md)
 
 # Suggestions
-If you have any suggestions you can submit them in the [ideas section](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
+If you have any suggestions you can submit them in the [ideas section](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
 
 # Frequently Asked Questions (FAQ)
 **Will you add version support for Minecraft 1.X.X?**
@@ -53,4 +52,4 @@ The simple answer is it makes it easier for me to develop this mod. Basically, A
 ## Versions after v0.4.0
 For versions after v0.4.0, there are few differences between the two mod loaders, and they are updated at the same time.
 ## Versions before v0.4.0
-For older versions of the mod, version numbers between mod loaders varied as they were developed independently. This repository contains the old Forge versions of this mod. The old Fabric repository is located [here](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric).
+For older versions of the mod, version numbers between mod loaders varied as they were developed independently. This repository contains the old Forge versions of this mod. The old Fabric repository is located [here](https://github.com/InterurbanDev/MinecraftRailroadBlocksFabric).
