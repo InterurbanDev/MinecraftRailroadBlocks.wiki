@@ -1,4 +1,5 @@
 # 🌐 Supported Languages
+
 Minecraft Railroad Blocks supports the following languages:
 | Language | Support Type | Versions | Percentage Translated |
 | --- | --- | --- | --- |
