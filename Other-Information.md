@@ -1,16 +1,4 @@
-# ⚠️ Issues
-[![See the Issue tracker](https://raw.githubusercontent.com/intergrav/devins-badges/refs/heads/v3/assets/cozy/documentation/issues_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues)
-
-You can report issues with this mod in the [issues tab](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues) above. You can also start a [discussion on GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions) or contact us on [Bluesky](https://bsky.app/profile/interurban.dev).
-
-# 🔗 Dependencies
-[![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
-
-The Architectury API is required for all versions since v0.5.0.
-## Fabric Only
-[![Requires Fabric API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/fabric-api_vector.svg)](https://modrinth.com/mod/fabric-api)
-
-# 🌐 Languages
+# 🌐 Supported Languages
 Minecraft Railroad Blocks supports the following languages:
 | Language | Support Type | Versions | Percentage Translated |
 | --- | --- | --- | --- |
@@ -19,9 +7,6 @@ Minecraft Railroad Blocks supports the following languages:
 | 🇨🇳 Simplified Chinese | Community | v0.3.2+ | 81% |
 
 [![Help me Translate](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/translate/generic-singular_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/blob/main/CONTRIBUTING.md)
-
-# 🗳️ Suggestions
-If you have any suggestions you can submit them in the [ideas section](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
 
 # ❓Frequently Asked Questions
 **Will you add version support for Minecraft 1.X.X?**
@@ -50,3 +35,18 @@ Yes! You can add this mod to your modpack. However, it is requested that you add
 **Why is the Architectury API required?**
 
 The simple answer is it makes it easier for me to develop this mod. Basically, Architectury allows me to develop one version of the mod and release it on several mod loaders. This isn't perfect, and there may be times where an issue is only present on one mod loader or I am unable to release a version for one mod loader. However, it is a lot easier than having several different versions of the mod developed independently.
+
+# 🔗 Dependencies
+[![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
+
+The Architectury API is required for all versions since v0.5.0.
+## Fabric Only
+[![Requires Fabric API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/fabric-api_vector.svg)](https://modrinth.com/mod/fabric-api)
+
+# ⚠️ Issues
+[![See the Issue tracker](https://raw.githubusercontent.com/intergrav/devins-badges/refs/heads/v3/assets/cozy/documentation/issues_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues)
+
+You can report issues with this mod in the [issues tab](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues) above. You can also start a [discussion on GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions) or contact us on [Bluesky](https://bsky.app/profile/interurban.dev).
+
+# 🗳️ Suggestions
+If you have any suggestions you can submit them in the [ideas section](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
