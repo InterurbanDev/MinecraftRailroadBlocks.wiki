@@ -1,7 +1,5 @@
+![Railroad Blocks](https://github.com/user-attachments/assets/8848ca24-cffd-4c2a-a2d8-08f4aa6b572c)
 # Welcome to the Railroad Blocks Wiki!
-
-![Railroad Blocks](https://user-images.githubusercontent.com/72585301/162553408-f6b9f69a-90e4-493c-a72f-1f7e793d3c7b.png)
-
 This mod adds several railroad-themed blocks to Minecraft.
 
 ![Available for Fabric](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/fabric_vector.svg)
