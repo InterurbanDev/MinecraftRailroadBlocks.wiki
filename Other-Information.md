@@ -23,7 +23,7 @@ Minecraft Railroad Blocks supports the following languages:
 # 🗳️ Suggestions
 If you have any suggestions you can submit them in the [ideas section](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
 
-# ❓Frequently Asked Questions (FAQ)
+# ❓Frequently Asked Questions
 **Will you add version support for Minecraft 1.X.X?**
 
 We have not decided which versions will be supported and which will not. If you want us to consider a specific version, please consider creating an issue/discussion for it on the Github page.
