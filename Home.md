@@ -26,7 +26,7 @@ You can download Railroad Blocks from the following locations:
 | 0.5.1 | :white_check_mark: | Added the Old Whistle Sign and fixed several bugs. |
 | 0.5.0 | :x: | Added support for 1.21 and made Architectury a required dependency |
 | 0.5.0-beta | :x: | Added support for 1.21 and made Architectury a required dependency |
-| 0.4.0 | :white_check_mark: | Reworked project files |
+| 0.4.0 | :x: | Reworked project files |
 | 0.3.4 | :x: | Updated to 1.20.x, fixed recipes |
 | 0.3.3 | :x: | Fixed translation error |
 | 0.3.2 | :x: | Minor fixes |
@@ -53,7 +53,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | 1.18.x | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | 1.17.x | :x: | :x: | N/A | :x: |
-| 1.16.x | :x: | :white_check_mark: | N/A | :x: |
+| 1.16.x | :white_check_mark: | :white_check_mark: | N/A | :x: |
 | < 1.16 | :x: | :x: | N/A | :x: |
 
 This shows all Minecraft versions for which a current version of the mod is available.
