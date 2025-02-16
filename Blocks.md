@@ -73,7 +73,7 @@ The whistle sign notifies a train driver that they are required to blow the whis
 
 # Old Whistle Sign
 
-The whistle sign notifies a train driver that they are required to blow the whistle/horn at this location. It can be built by placing an light gray concrete powder block and black dye in a crafting area.
+The whistle sign notifies a train driver that they are required to blow the whistle/horn at this location. It can be built by placing a light gray concrete powder block and black dye in a crafting area.
 
 | Old Whistle Sign |  |
 | --- | --- |
