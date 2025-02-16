@@ -2,7 +2,7 @@
 
 The iron crossbuck warns that you are near a railroad crossing. The iron crossbuck is a slightly more expensive version of the crossbuck, but it is stronger. It can be built by using six iron ingots in a crafting bench, which gives you three iron crossbucks.
 
-![2022-04-11_17 13 37](https://user-images.githubusercontent.com/72585301/162835378-26fe8d70-ba58-4640-8d6e-8617fad933c1.png)
+![Iron crossbuck crafting recipe, which is iron ingots in the top left, top right, center, and bottom row. This gives 3 iron crossbucks.](https://user-images.githubusercontent.com/72585301/162835378-26fe8d70-ba58-4640-8d6e-8617fad933c1.png)
 
 | Iron Crossbuck |  |
 | --- | --- |
@@ -18,7 +18,7 @@ The iron pole is a block which can be used to elevate other sign blocks. The iro
 
 In v0.4.0+, you are given two iron poles when using this recipe.
 
-![2022-04-07_21 38 35](https://user-images.githubusercontent.com/72585301/162346771-268d3377-6b2c-49bd-aefb-f99eb26aea34.png)
+![Iron pole crafting recipe, which is three iron ingots down the center.](https://user-images.githubusercontent.com/72585301/162346771-268d3377-6b2c-49bd-aefb-f99eb26aea34.png)
 
 | Iron Pole |  |
 | --- | --- |
@@ -32,7 +32,7 @@ In v0.4.0+, you are given two iron poles when using this recipe.
 
 The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are approaching a railroad crossing. It can be constructed in a crafting bench similarly to a compass with four iron ingots, but using yellow dye instead of redstone dust, which gives you three signs.
 
-![2022-04-11_17 13 20](https://user-images.githubusercontent.com/72585301/162835577-099dc597-4e93-4a93-a9aa-c64324ad2660.png)
+![Railroad crossing advance warning sign crafting recipe, which is a piece of yellow dye in the center, surrounded by iron ingots on each side, but not in the corners.](https://user-images.githubusercontent.com/72585301/162835577-099dc597-4e93-4a93-a9aa-c64324ad2660.png)
 
 | RXR Advance Sign |  |
 | --- | --- |
@@ -47,7 +47,7 @@ The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are
 
 The crossing lights warn of an approaching train when flashing. Currently this block is only decorative and has no in-game functionality.
 
-![2024-11-16_17 20 37](https://github.com/user-attachments/assets/c3cbcbca-e336-4bfb-983d-cef3028c4e2e)
+![Railroad crossing lights recipe, which is three iron ingots down the center, and a redstone lamp in the center on each side.](https://github.com/user-attachments/assets/c3cbcbca-e336-4bfb-983d-cef3028c4e2e)
 
 | Railroad Crossing Lights |  |
 | --- | --- |
@@ -61,7 +61,7 @@ The crossing lights warn of an approaching train when flashing. Currently this b
 
 The whistle sign notifies a train driver that they are required to blow the whistle/horn at this location. It can be built by placing an iron ingot in the bottom middle slot and white dye in the center slot in a crafting bench.
 
-![2022-04-11_17 13 09](https://user-images.githubusercontent.com/72585301/162835939-108b552a-4b78-413b-980f-34241d913a73.png)
+![Whistle sign crafting recipe, which is a piece of white dye above an iron ingot.](https://user-images.githubusercontent.com/72585301/162835939-108b552a-4b78-413b-980f-34241d913a73.png)
 
 | Whistle Sign | |
 | --- | --- |
@@ -75,11 +75,19 @@ The whistle sign notifies a train driver that they are required to blow the whis
 
 The whistle sign notifies a train driver that they are required to blow the whistle/horn at this location. It can be built by placing an light gray concrete powder block and black dye in a crafting area.
 
+| Old Whistle Sign |  |
+| --- | --- |
+| Stackable | Yes (64) |
+| Strength | 2 |
+| Tools | Hand, Axe |
+| Transparent | No |
+| Waterloggable | Yes |
+
 # Wooden Crossbuck
 
 The wooden crossbuck warns that you are near a railroad crossing. The wooden crossbuck is a slightly cheaper to produce version of the crossbuck, but it is weaker. It can be built by using five iron ingots in an X shape and one wooden stick in the bottom middle slot in a crafting bench, which gives you three wooden crossbucks.
 
-![2022-04-11_17 13 33](https://user-images.githubusercontent.com/72585301/162835500-e710e526-5f51-4170-8a91-4fab786df7d5.png)
+![Wooden crossbuck crafting recipe, which is a five iron ingots in an X shape, with one stick in the bottom center.](https://user-images.githubusercontent.com/72585301/162835500-e710e526-5f51-4170-8a91-4fab786df7d5.png)
 
 | Wooden Crossbuck |  |
 | --- | --- |
@@ -93,7 +101,7 @@ The wooden crossbuck warns that you are near a railroad crossing. The wooden cro
 
 The wooden pole is a block which can be used to elevate other sign blocks. It can be built by using three sticks in a straight line in a crafting bench.
 
-![2022-04-07_21 38 28](https://user-images.githubusercontent.com/72585301/162346840-99c039d5-6c22-4e47-9212-8e6e7f356a46.png)
+![Wooden pole crafting recipe, which is three sticks down the center.](https://user-images.githubusercontent.com/72585301/162346840-99c039d5-6c22-4e47-9212-8e6e7f356a46.png)
 
 | Wooden Pole |  |
 | --- | --- |
