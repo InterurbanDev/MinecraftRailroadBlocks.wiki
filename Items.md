@@ -1,6 +1,6 @@
 # Blue Flag
 
-The blue flag is an item which can be used to signal trains. It is typically used to indicate an unusual condition in which equipment or trains should not operate. For example, it could be used to indicate that a train should not be moved for safety. The item can be held in your hand like any tool. It can be constructed using two sticks and blue wool in a crafting bench.
+The blue flag is an item which can be used to signal trains. It is typically used to indicate an unusual condition in which equipment or trains should not operate. For example, it could be used to indicate that a train should not be moved for safety, such as when people are working on it. The item can be held in your hand like any tool. It can be constructed using two sticks and blue wool in a crafting bench.
 
 ![2022-07-01_22 17 03](https://user-images.githubusercontent.com/72585301/176983167-05133c4a-2bb6-4133-a780-71bdcc8193bd.png)
 
