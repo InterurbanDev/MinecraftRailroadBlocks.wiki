@@ -41,19 +41,19 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 ## Supported Minecraft Versions
 
-| Minecraft Version | Fabric | Forge | NeoForged | Quilt |
-| --- | --- | --- | --- | --- |
-| 1.21.2+ | :x: | :x: | :x: | :x: |
-| 1.21 - 1.21.2 | :white_check_mark: | :x: | :white_check_mark: | :x: |
-| 1.20.6 | Discontinued (v0.5.2) | :x: | Discontinued (v0.4.0) | :x: |
-| 1.20.5 | Discontinued (v0.5.2) | N/A | Discontinued (v0.4.0) | :x: |
-| 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 1.20 | :white_check_mark: | :white_check_mark: | N/A | :x: |
-| 1.19.3 - 1.19.4 | Discontinued (v0.3.1) | :x: | N/A | :x: |
-| 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A | :x: |
-| 1.18.x | :white_check_mark: | :white_check_mark: | N/A | :x: |
-| 1.17.x | :x: | :x: | N/A | :x: |
-| 1.16.x | :white_check_mark: | :white_check_mark: | N/A | :x: |
-| < 1.16 | :x: | :x: | N/A | :x: |
+| Minecraft Version | Fabric | Forge | NeoForged |
+| --- | --- | --- | --- |
+| 1.21.2+ | :x: | :x: | :x: |
+| 1.21 - 1.21.2 | :white_check_mark: | :x: | :white_check_mark: |
+| 1.20.6 | Discontinued (v0.5.2) | :x: | Discontinued (v0.4.0) |
+| 1.20.5 | Discontinued (v0.5.2) | N/A | Discontinued (v0.4.0) |
+| 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1.20 | :white_check_mark: | :white_check_mark: | N/A |
+| 1.19.3 - 1.19.4 | Discontinued (v0.3.1) | :x: | N/A |
+| 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A |
+| 1.18.x | :white_check_mark: | :white_check_mark: | N/A |
+| 1.17.x | :x: | :x: | N/A |
+| 1.16.x | :white_check_mark: | :white_check_mark: | N/A |
+| < 1.16 | :x: | :x: | N/A |
 
 This shows all Minecraft versions for which a current version of the mod is available.
