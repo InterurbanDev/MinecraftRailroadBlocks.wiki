@@ -11,32 +11,32 @@ Minecraft Railroad Blocks supports the following languages:
 [![Help me Translate](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/translate/generic-singular_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/blob/main/CONTRIBUTING.md)
 
 # ❓Frequently Asked Questions
-**Will you add version support for Minecraft 1.X.X?**
+**Will you add version support for Minecraft [Version Number]?**
 
-We have not decided which versions will be supported and which will not. If you want us to consider a specific version, please consider creating an issue/discussion for it on the Github page.
+We have not decided which versions will be supported and which will not. If you want us to consider a specific version, please consider creating an issue or discussion for it on the Github page.
 That being said here's some things to consider:
 * We will not consider support for any version prior to Minecraft 1.0 (Alpha and Beta versions).
 * We will not consider support for any snapshots.
-* Adding more supported Minecraft versions makes it more difficult to update the mod.
+* Versions with more mods available for it will be prioritized.
 * Older Minecraft versions are harder to support.
 
 ***
 
 **Will you create your own track system (like Create or Immersive Railroading)?**
 
-This is not planned. I simply do not have the skill or knowledge required to create that kind of system. This mod will feature primarily decorative blocks, although some interactive blocks are planned for development.
+This is not currently planned, and it is recommended to use this mod in conjunction with other mods instead. This mod will feature primarily decorative blocks, although some interactive blocks are planned for development.
 
 ***
 
 **Can I add this mod to my modpack?**
 
-Yes! You can add this mod to your modpack. However, it is requested that you add a link to our [Modrinth](https://modrinth.com/mod/railroad-blocks) or [GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks) page or otherwise provide reasonable attribution.
+Yes! You can add this mod to your modpack. However, if you are sharing your modpack online, it is requested that you add a link to our [Modrinth](https://modrinth.com/mod/railroad-blocks) or [GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks) pages if possible.
 
 ***
 
 **Why is the Architectury API required?**
 
-The simple answer is it makes it easier for me to develop this mod. Basically, Architectury allows me to develop one version of the mod and release it on several mod loaders. This isn't perfect, and there may be times where an issue is only present on one mod loader or I am unable to release a version for one mod loader. However, it is a lot easier than having several different versions of the mod developed independently.
+The simple answer is it makes it easier to develop this mod. Basically, Architectury allows developers to create one version of the mod and release it on several mod loaders.
 
 # 🔗 Dependencies
 [![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
