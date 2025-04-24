@@ -42,7 +42,7 @@ The simple answer is it makes it easier to develop this mod. Basically, Architec
 [![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
 
 The Architectury API is required for all versions since v0.5.0.
-## Fabric Only
+## Fabric and Quilt Only
 [![Requires Fabric API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/fabric-api_vector.svg)](https://modrinth.com/mod/fabric-api)
 
 # ⚠️ Issues
