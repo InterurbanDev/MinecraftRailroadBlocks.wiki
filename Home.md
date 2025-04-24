@@ -5,6 +5,7 @@ This mod adds several railroad-themed blocks to Minecraft.
 ![Available for Fabric](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/fabric_vector.svg)
 ![Available for Forge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/forge_vector.svg)
 ![Available for NeoForge](https://interurban.dev/resources/neoforge_vector.svg)
+![Available for Quilt](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/quilt_vector.svg)
 [![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
 
 You can download Railroad Blocks from the following locations:
@@ -41,10 +42,10 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 ## Supported Minecraft Versions
 
-| Minecraft Version | Fabric | Forge | NeoForged |
+| Minecraft Version | Fabric/Quilt | Forge | NeoForged |
 | --- | --- | --- | --- |
-| 1.21.2+ | :x: | :x: | :x: |
-| 1.21 - 1.21.2 | :white_check_mark: | :x: | :white_check_mark: |
+| 1.21.2+ | :x: | N/A | :x: |
+| 1.21 - 1.21.2 | :white_check_mark: | N/A | :white_check_mark: |
 | 1.20.6 | Discontinued (v0.5.2) | :x: | Discontinued (v0.4.0) |
 | 1.20.5 | Discontinued (v0.5.2) | N/A | Discontinued (v0.4.0) |
 | 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
