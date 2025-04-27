@@ -20,6 +20,7 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.6.3 | :white_check_mark: | Fixed Crossing Lights not being Craftable, Added 1.12.2 Support. |
 | 0.6.2 | :white_check_mark: | Fixed mod not working on 1.21.1 |
 | 0.6.1 | :x: | Added Turkish translation |
 | 0.6.0 | :white_check_mark: | Added Crossing Lights! |
@@ -44,8 +45,8 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 | Minecraft Version | Fabric/Quilt | Forge | NeoForged |
 | --- | --- | --- | --- |
-| 1.21.2+ | :x: | N/A | :x: |
-| 1.21 - 1.21.2 | :white_check_mark: | N/A | :white_check_mark: |
+| 1.21.2+ | :x: | :x: | :x: |
+| 1.21 - 1.21.2 | :white_check_mark: | :x: | :white_check_mark: |
 | 1.20.6 | Discontinued (v0.5.2) | :x: | Discontinued (v0.4.0) |
 | 1.20.5 | Discontinued (v0.5.2) | N/A | Discontinued (v0.4.0) |
 | 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -55,6 +56,9 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.18.x | :white_check_mark: | :white_check_mark: | N/A |
 | 1.17.x | :x: | :x: | N/A |
 | 1.16.x | :white_check_mark: | :white_check_mark: | N/A |
-| < 1.16 | :x: | :x: | N/A |
+| 1.13.x - 1.15.x | :x: | :x: | N/A |
+| 1.12.x | N/A | :white_check_mark: | N/A |
+| < 1.12 | N/A | :x: | N/A |
+
 
 This shows all Minecraft versions for which a current version of the mod is available.
