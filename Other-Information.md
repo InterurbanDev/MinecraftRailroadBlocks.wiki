@@ -45,6 +45,8 @@ The Architectury API is required for all versions since v0.5.0.
 ## Fabric and Quilt Only
 [![Requires Fabric API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/fabric-api_vector.svg)](https://modrinth.com/mod/fabric-api)
 
+The Fabric API is required for both Fabric and Quilt, although the Quilted Fabric API should work as a replacement for the Fabric API on Quilt.
+
 # ⚠️ Issues
 [![See the Issue tracker](https://raw.githubusercontent.com/intergrav/devins-badges/refs/heads/v3/assets/cozy/documentation/issues_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues)
 
