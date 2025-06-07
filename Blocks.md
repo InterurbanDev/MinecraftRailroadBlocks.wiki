@@ -18,7 +18,8 @@ The iron pole is a block which can be used to elevate other sign blocks. The iro
 
 In v0.4.0+, you are given two iron poles when using this recipe.
 
-![Iron pole crafting recipe, which is three iron ingots down the center.](https://user-images.githubusercontent.com/72585301/162346771-268d3377-6b2c-49bd-aefb-f99eb26aea34.png)
+![Iron pole crafting recipe, which is three iron ingots down the center.](https://github.com/user-attachments/assets/2ef047e5-adb3-482c-b41f-adfa21893a33)
+
 
 | Iron Pole |  |
 | --- | --- |
@@ -74,6 +75,8 @@ The whistle sign notifies a train driver that they are required to blow the whis
 # Old Whistle Sign
 
 The whistle sign notifies a train driver that they are required to blow the whistle/horn at this location. This variant is an older design made from concrete instead of iron. It can be built by placing a light gray concrete powder block and black dye in a crafting area.
+
+![Old whistle sign crafting recipe, which is a piece of black dye above light gray concrete powder.](https://github.com/user-attachments/assets/a7f04109-110b-4959-a1f6-75bc7fefd552)
 
 | Old Whistle Sign |  |
 | --- | --- |
