@@ -16,8 +16,6 @@ The iron crossbuck warns that you are near a railroad crossing. The iron crossbu
 
 The iron pole is a block which can be used to elevate other sign blocks. The iron version is slightly stronger than the wooden variant. It can be built by using three iron ingots in a straight line in a crafting bench.
 
-In v0.4.0+, you are given two iron poles when using this recipe.
-
 ![Iron pole crafting recipe, which is three iron ingots down the center.](https://github.com/user-attachments/assets/2ef047e5-adb3-482c-b41f-adfa21893a33)
 
 
