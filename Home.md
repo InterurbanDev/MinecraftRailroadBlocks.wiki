@@ -20,12 +20,13 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
-| 0.6.3 | :white_check_mark: | Fixed Crossing Lights not being Craftable, Added 1.12.2 Support. |
-| 0.6.2 | :white_check_mark: | Fixed mod not working on 1.21.1 |
+| 0.6.4 | :white_check_mark: | Fixed issue with Minecraft crashing, introduced Forgix merged jars |
+| 0.6.3 | :x: | Fixed Crossing Lights not being Craftable, Added 1.12.2 Support. |
+| 0.6.2 | :x: | Fixed mod not working on 1.21.1 |
 | 0.6.1 | :x: | Added Turkish translation |
-| 0.6.0 | :white_check_mark: | Added Crossing Lights! |
-| 0.5.2 | :white_check_mark: | Fixed issue with en_gb translation. |
-| 0.5.1 | :white_check_mark: | Added the Old Whistle Sign and fixed several bugs. |
+| 0.6.0 | :x: | Added Crossing Lights! |
+| 0.5.2 | :x: | Fixed issue with en_gb translation. |
+| 0.5.1 | :x: | Added the Old Whistle Sign and fixed several bugs. |
 | 0.5.0 | :x: | Added support for 1.21 and made Architectury a required dependency |
 | 0.5.0-beta | :x: | Added support for 1.21 and made Architectury a required dependency |
 | 0.4.0 | :x: | Reworked project files |
@@ -57,7 +58,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.17.x | :x: | :x: | N/A |
 | 1.16.x | :white_check_mark: | :white_check_mark: | N/A |
 | 1.13.x - 1.15.x | :x: | :x: | N/A |
-| 1.12.x | N/A | :white_check_mark: | N/A |
+| 1.12.x | N/A | Currently outdated | N/A |
 | < 1.12 | N/A | :x: | N/A |
 
 
