@@ -3,8 +3,10 @@
 Minecraft Railroad Blocks supports the following languages:
 | Language | Support Type | Versions | Percentage Translated |
 | --- | --- | --- | --- |
-| 🇺🇸 American English | ✅ | ✅ | 100% |
-| 🇬🇧 British English | ✅ | ✅ | 100% |
+| 🇺🇸 American English | Native | ✅ | 100% |
+| 🇦🇿 Azerbaijan | Community | v0.6.5+ | 100% |
+| 🇬🇧 British English | Native | ✅ | 100% |
+| 🇨🇦 Canadian English | Native | ✅ | 100% |
 | 🇨🇳 Simplified Chinese | Community | v0.3.2+ | 81% |
 | 🇹🇷 Turkish | Community | v0.6.1+ | 100% |
 
@@ -44,7 +46,7 @@ The simple answer is it makes it easier to develop this mod. Basically, Architec
 
 The **only official** pages for this mod are our [Modrinth](https://modrinth.com/mod/railroad-blocks), [CurseForge](https://curseforge.com/minecraft/mc-mods/railroad-blocks), and [GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks) pages, which are shown on the website, wiki, and README file. Other websites may have our mod, as the mod license allows redistribution, but we have no way to verify that these sites are legitimate and not malicious. Additionally, these websites may not have the latest versions of the mod. Because of these facts, it is NOT recommended to use other websites to download this mod.
 
-This advice does not necessarily extend to mod launchers which utilize the Modrinth or CurseForge APIs to download official versions directly from our pages. These are generally safe and include launchers such as Modrinth, CurseForge, and ATLauncher.
+This advice does not necessarily extend to mod launchers which utilize the Modrinth and/or CurseForge APIs to download official versions directly from our pages. These are generally safe and include launchers such as ATLauncher, CurseForge, Modrinth App, and Prism Launcher.
 
 # 🔗 Dependencies
 [![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
