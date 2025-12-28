@@ -15,11 +15,12 @@ Minecraft Railroad Blocks supports the following languages:
 # ❓Frequently Asked Questions
 **Will you add version support for Minecraft [Version Number]?**
 
-We have not decided which versions will be supported and which will not. If you want us to consider a specific version, please consider creating an issue or discussion for it on the Github page.
-That being said here's some things to consider:
+You can always ask us to consider a specific Minecraft version, however, adding support for new versions adds significant complexity to updating the mod.
+Note however:
 * We will not consider support for any version prior to Minecraft 1.0 (Alpha and Beta versions).
 * We will not consider support for any snapshots.
 * Versions with more mods available for it will be prioritized.
+* More popular and newer Minecraft versions will be prioritized.
 * Older Minecraft versions are harder to support.
 
 ***
