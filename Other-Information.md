@@ -32,13 +32,13 @@ This is not currently planned, and it is recommended to use this mod in conjunct
 
 **Can I add this mod to my modpack?**
 
-Yes! You can add this mod to your modpack. However, if you are sharing your modpack online, we ask that you add a link to our [Modrinth](https://modrinth.com/mod/railroad-blocks) or [GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks) pages, however this is optional.
+Yes!
 
 ***
 
 **Why is the Architectury API required?**
 
-The simple answer is it makes it easier to develop this mod. Basically, Architectury allows developers to create one version of the mod and release it on several mod loaders.
+The simple answer is it makes it easier to develop this mod. Basically, Architectury allows developers to create one version of the mod and release it for several mod loaders.
 
 ***
 
@@ -46,16 +46,16 @@ The simple answer is it makes it easier to develop this mod. Basically, Architec
 
 The **only official** pages for this mod are our [Modrinth](https://modrinth.com/mod/railroad-blocks), [CurseForge](https://curseforge.com/minecraft/mc-mods/railroad-blocks), and [GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks) pages, which are shown on the website, wiki, and README file. Other websites may have our mod, as the mod license allows redistribution, but we have no way to verify that these sites are legitimate and not malicious. Additionally, these websites may not have the latest versions of the mod. Because of these facts, it is NOT recommended to use other websites to download this mod.
 
-This advice does not necessarily extend to mod launchers which utilize the Modrinth and/or CurseForge APIs to download official versions directly from our pages. These are generally safe and include launchers such as ATLauncher, CurseForge, Modrinth App, and Prism Launcher.
+Note that some mod launchers utilize the Modrinth and/or CurseForge APIs to download official versions directly from our pages. These are generally safe and include launchers such as ATLauncher, CurseForge, Modrinth App, and Prism Launcher.
 
 # 🔗 Dependencies
 [![Requires Architectury API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/architectury-api_vector.svg)](https://modrinth.com/mod/architectury-api)
 
-The Architectury API is required for all versions since v0.5.0.
+The Architectury API is required for all versions since v0.5.0 except 1.12.x.
 ## Fabric and Quilt Only
 [![Requires Fabric API](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/requires/fabric-api_vector.svg)](https://modrinth.com/mod/fabric-api)
 
-The Fabric API is required for both Fabric and Quilt, although the Quilted Fabric API should work as a replacement for the Fabric API on Quilt.
+The Fabric API is required for when running the mod with either Fabric and Quilt, although the Quilted Fabric API should work as a replacement for the Fabric API on Quilt.
 
 # ⚠️ Issues
 [![See the Issue tracker](https://raw.githubusercontent.com/intergrav/devins-badges/refs/heads/v3/assets/cozy/documentation/issues_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues)
