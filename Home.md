@@ -20,6 +20,7 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.7.0-alpha | :white_check_mark: | Added one-sided railroad crossing light! |
 | 0.6.5 | :white_check_mark: | Added Azerbaijan and Canadian English translations! |
 | 0.6.4 | :white_check_mark: | Fixed issue with Minecraft crashing, introduced Forgix merged jars |
 | 0.6.3 | :x: | Fixed Crossing Lights not being Craftable, Added 1.12.2 Support. |
@@ -49,18 +50,17 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | --- | --- | --- | --- |
 | 1.21.2+ | :x: | :x: | :x: |
 | 1.21 - 1.21.2 | :white_check_mark: | :x: | :white_check_mark: |
-| 1.20.6 | Discontinued (v0.5.2) | :x: | Discontinued (v0.4.0) |
-| 1.20.5 | Discontinued (v0.5.2) | N/A | Discontinued (v0.4.0) |
-| 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 1.20 | :white_check_mark: | :white_check_mark: | N/A |
-| 1.19.3 - 1.19.4 | Discontinued (v0.3.1) | :x: | N/A |
-| 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | N/A |
-| 1.18.x | :white_check_mark: | :white_check_mark: | N/A |
-| 1.17.x | :x: | :x: | N/A |
-| 1.16.x | :white_check_mark: | :white_check_mark: | N/A |
-| 1.13.x - 1.15.x | :x: | :x: | N/A |
-| 1.12.x | N/A | :white_check_mark: | N/A |
-| < 1.12 | N/A | :x: | N/A |
+| 1.20.5 - 1.20.6 | Discontinued (v0.5.2) | :x: | Discontinued (v0.4.0) |
+| 1.20.1 - 1.20.4 | :white_check_mark: | :white_check_mark: | Discontinued (v0.6.5) |
+| 1.20 | :white_check_mark: | :white_check_mark: | |
+| 1.19.3 - 1.19.4 | Discontinued (v0.3.1) | :x: | |
+| 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | |
+| 1.18.x | :white_check_mark: | :white_check_mark: | |
+| 1.17.x | :x: | :x: | |
+| 1.16.x | :white_check_mark: | :white_check_mark: | |
+| 1.13.x - 1.15.x | :x: | :x: | |
+| 1.12.x | | :white_check_mark: | |
+| < 1.12 | | :x: | |
 
 
 This shows all Minecraft versions for which a current version of the mod is available.
