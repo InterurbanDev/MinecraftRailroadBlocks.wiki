@@ -20,7 +20,8 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
-| 0.7.0-alpha | :white_check_mark: | Added one-sided railroad crossing light! |
+| 0.7.0-alpha.1 | :white_check_mark: | Fixed blocks not rendering on several versions |
+| 0.7.0-alpha | :x: | Added one-sided railroad crossing light! |
 | 0.6.5 | :white_check_mark: | Added Azerbaijan and Canadian English translations! |
 | 0.6.4 | :white_check_mark: | Fixed issue with Minecraft crashing, introduced Forgix merged jars |
 | 0.6.3 | :x: | Fixed Crossing Lights not being Craftable, Added 1.12.2 Support. |
