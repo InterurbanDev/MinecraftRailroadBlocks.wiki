@@ -18,6 +18,10 @@ You can download Railroad Blocks from the following locations:
 
 ## Mod Versions
 
+| Recommended Version | Latest Version |
+| --- | --- |
+| 0.6.5 | 0.7.0-alpha.2 |
+
 | Mod Version | Supported | Description |
 | --- | --- | --- |
 | 0.7.0-alpha.2 | :white_check_mark: | Added yard limit sign! |
@@ -60,7 +64,8 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.18.x | :white_check_mark: | :white_check_mark: | |
 | 1.17.x | :x: | :x: | |
 | 1.16.x | :white_check_mark: | :white_check_mark: | |
-| 1.13.x - 1.15.x | :x: | :x: | |
+| 1.14.x - 1.15.x | :x: | :x: | |
+| 1.13.x | | :x: | |
 | 1.12.x | | :white_check_mark: | |
 | < 1.12 | | :x: | |
 
