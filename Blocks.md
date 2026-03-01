@@ -7,7 +7,7 @@ The iron crossbuck warns that you are near a railroad crossing. The iron crossbu
 | Iron Crossbuck |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 2 |
+| Strength | 2.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
@@ -22,7 +22,7 @@ The iron pole is a block which can be used to elevate other sign blocks. The iro
 | Iron Pole |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 2 |
+| Strength | 2.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
@@ -36,7 +36,7 @@ The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are
 | RXR Advance Sign |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 2 |
+| Strength | 2.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
@@ -51,7 +51,7 @@ The crossing lights warn of an approaching train when flashing. Currently this b
 | Railroad Crossing Lights |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 2 |
+| Strength | 2.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
@@ -65,7 +65,7 @@ The whistle sign notifies a train driver that they are required to blow the whis
 | Whistle Sign | |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 2 |
+| Strength | 2.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
@@ -79,7 +79,7 @@ The whistle sign notifies a train driver that they are required to blow the whis
 | Old Whistle Sign |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 2 |
+| Strength | 2.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
@@ -93,7 +93,7 @@ The wooden crossbuck warns that you are near a railroad crossing. The wooden cro
 | Wooden Crossbuck |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 1 |
+| Strength | 1.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
@@ -107,7 +107,7 @@ The wooden pole is a block which can be used to elevate other sign blocks. It ca
 | Wooden Pole |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 1 |
+| Strength | 1.0 |
 | Tools | Hand, Axe |
 | Transparent | No |
 | Waterloggable | Yes |
