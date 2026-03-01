@@ -20,6 +20,7 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.7.0-alpha.2 | :white_check_mark: | Added yard limit sign! |
 | 0.7.0-alpha.1 | :white_check_mark: | Fixed blocks not rendering on several versions |
 | 0.7.0-alpha | :x: | Added one-sided railroad crossing light! |
 | 0.6.5 | :white_check_mark: | Added Azerbaijan and Canadian English translations! |
