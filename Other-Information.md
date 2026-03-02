@@ -15,10 +15,10 @@ Minecraft Railroad Blocks supports the following languages:
 # ❓Frequently Asked Questions
 **Will you add version support for Minecraft [Version Number]?**
 
-You can always ask us to consider a specific Minecraft version, however, adding support for new versions adds significant complexity to updating the mod.
+You can always ask me to consider a specific Minecraft version, however, adding support for new versions adds significant complexity to updating the mod.
 Note however:
-* We will not consider support for any version prior to Minecraft 1.0 (Alpha and Beta versions).
-* We will not consider support for any snapshots.
+* I will not consider support for any version prior to Minecraft 1.0 (Alpha and Beta versions).
+* I will not consider support for any snapshots.
 * Versions with more mods available for it will be prioritized.
 * More popular and newer Minecraft versions will be prioritized.
 * Older Minecraft versions are harder to support.
@@ -27,7 +27,7 @@ Note however:
 
 **Will you create your own track system (like Create or Immersive Railroading)?**
 
-This is not currently planned, and it is recommended to use this mod in conjunction with other mods instead. This mod will feature primarily decorative blocks, although some interactive blocks are planned for development.
+This is not currently planned, and it is recommended to use this mod in conjunction with these other mods instead. This mod will feature primarily decorative blocks, although some interactive blocks are planned for development.
 
 ***
 
@@ -61,7 +61,7 @@ The Fabric API is required for when running the mod with either Fabric and Quilt
 # ⚠️ Issues
 [![See the Issue tracker](https://raw.githubusercontent.com/intergrav/devins-badges/refs/heads/v3/assets/cozy/documentation/issues_vector.svg)](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues)
 
-You can report issues with this mod in the [issues tab](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues) above. You can also start a [discussion on GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions) or contact us on [Bluesky](https://bsky.app/profile/interurban.dev).
+You can report issues with this mod in the [issues tab](https://github.com/InterurbanDev/MinecraftRailroadBlocks/issues) above. You can also start a [discussion on GitHub](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions) or contact me on [Bluesky](https://bsky.app/profile/interurban.dev).
 
 # 🗳️ Suggestions
 If you have any suggestions you can submit them in the [ideas section](https://github.com/InterurbanDev/MinecraftRailroadBlocks/discussions/categories/ideas) of the discussions page.
