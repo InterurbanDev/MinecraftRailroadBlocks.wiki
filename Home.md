@@ -24,6 +24,7 @@ You can download Railroad Blocks from the following locations:
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.7.0-beta | :white_check_mark: | Updated mod dependencies |
 | 0.7.0-alpha.2 | :white_check_mark: | Added yard limit sign! |
 | 0.7.0-alpha.1 | :white_check_mark: | Fixed blocks not rendering on several versions |
 | 0.7.0-alpha | :x: | Added one-sided railroad crossing light! |
@@ -69,6 +70,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.13.x | | :x: | |
 | 1.12.x | | :white_check_mark: | |
 | < 1.12 | | :x: | |
+
 *This version was discontinued due to the Architectury dependency being unavailable.
 
 This shows all Minecraft versions for which a current version of the mod is available.
