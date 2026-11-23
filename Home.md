@@ -20,7 +20,7 @@ You can download Railroad Blocks from the following locations:
 
 | Recommended Version | Latest Version |
 | --- | --- |
-| 0.6.5 | 0.7.0-alpha.2 |
+| 0.6.5 | 0.7.0-beta |
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
