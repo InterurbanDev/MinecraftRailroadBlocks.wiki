@@ -63,11 +63,12 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 | 1.19 - 1.19.2 | :white_check_mark: | :white_check_mark: | |
 | 1.18.x | :white_check_mark: | :white_check_mark: | |
 | 1.17.x | :x: | :x: | |
-| 1.16.x | :white_check_mark: | :white_check_mark: | |
+| 1.16.4 - 1.16.5 | :white_check_mark: | :white_check_mark: | |
+| 1.16 - 1.16.3 | Discontinued* | Discontinued* | |
 | 1.14.x - 1.15.x | :x: | :x: | |
 | 1.13.x | | :x: | |
 | 1.12.x | | :white_check_mark: | |
 | < 1.12 | | :x: | |
-
+*This version was discontinued due to the Architectury dependency being unavailable.
 
 This shows all Minecraft versions for which a current version of the mod is available.
